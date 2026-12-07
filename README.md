@@ -12,7 +12,7 @@ AtlasOS is an independent, Ubuntu-based Linux project for classroom computers an
 
 - The Qt/QML Atlas Shell puts lessons, files, settings and a dock in one workspace. Classic, Light and Dark themes are available.
 - **Materyal Merkezi** organizes shortcuts to educational materials by grade and subject. Access to external resources depends on their providers, connectivity and applicable authorization.
-- **Atlas Paper** opens PDFs and offers a lesson view for presenting material.
+- **Atlas Paper** opens PDFs and offers a lesson view for presenting material. Both views support two-finger zoom and touch navigation.
 - **Atlas Media** opens supported local audio and video files.
 - **Atlas Browser** opens education resources. Selected resources can use Chrome when Chrome is installed and the applicable site is reachable.
 - **Atlas Kalem**, adapted from Pardus Kalem, provides whiteboard and transparent desktop annotation modes.

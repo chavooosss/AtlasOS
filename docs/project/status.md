@@ -1,21 +1,14 @@
 # AtlasOS project status
 
-## Current source line: 0.6.4
+## AtlasOS research release
 
-The root `VERSION` file is `0.6.4`. This is a Development Preview source candidate carrying forward the 0.6.3 UI/boot work and adding the user-triggered official external-browser installation path. The project owner selected the pre-existing `AtlasOS-0.6.4-Smartboard-Demo-amd64.iso` as the current local USB-test reference (3,273,457,664 bytes; SHA-256 `491c2a931a3f8ecfe75f0bd25bf6d1c10fac7670b978b491310ed90b1d677587`). Its embedded build identity is 20261014-22:26, and its source commit is not recorded; it is not evidence that the current `main` source was built or validated. Exact-image physical validation is pending. There is no public 0.6.4 binary download, tag, or GitHub Release. See the [selected image record](../validation/selected-0.6.4-smartboard-demo.md).
+AtlasOS is a frozen classroom research release. Its [technical release record](../research-rc3/release.md) separates the evaluation ISO, system components, and evidence from public source history. The [installation record](../research-rc3/installation.md) identifies the actual installer and validation scope. Hardware compatibility remains device-specific. The ISO is reserved for controlled evaluation.
 
-The project owner reports one successful UEFI Live USB test on a Casper Excalibur G870 for the exact 0.6.3 RC1 image. That physical result and the prior 0.6.3 OVMF/QEMU boot are historical evidence for 0.6.3 only; they do not validate a 0.6.4 build. See the [0.6.3 artifact-bound record](../validation/physical-0.6.3-rc1.md).
+## Public repository and historical implementation
 
-## Public project status
+The root `VERSION` value `0.6.4` identifies the historical implementation and public build scripts in this repository. The public README, official website, and research release record cover the newer evaluated product. Read the [publication record](publication-record.md) for the boundaries of this repository.
 
-The AtlasOS source repository and product website are public. The repository is a curated source baseline; its initial commit does not reconstruct pre-Git development history. No ISO download is published. The historical 0.6.3 binary remains on its recorded package notice, archive component, and source-obligation review hold. The new 0.6.4 candidate requires its own clean build and validation. See the [publication record](publication-record.md) and [release status](../release/README.md).
-## Historical 0.6.2 status
-
-AtlasOS 0.6.2 is a **Development Preview / Physical Validation Build**. The physical result in this document is user-reported; this documentation work did not independently reproduce it.
-
-## 0.6.3 RC physical validation
-
-The project owner reports that the exact 0.6.3 RC1 artifact reached the AtlasOS Live desktop on a Casper Excalibur G870 using UEFI, through Atlas Boot Manager and the Atlas boot backend. No blocking issue was reported during this smoke test. This is a single-device user report, not a compatibility guarantee. See the [artifact-bound record](../validation/physical-0.6.3-rc1.md).
+The status tables and physical observations below describe early public-source milestones. Each result belongs to its recorded artifact. See the [selected historical 0.6.4 demo](../validation/selected-0.6.4-smartboard-demo.md) and [historical 0.6.3 physical test](../validation/physical-0.6.3-rc1.md).
 
 ## Status legend
 

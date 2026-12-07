@@ -4,7 +4,7 @@ export const captures = {
       "image": "/AtlasOS/images/product/atlasos/desktop.webp",
       "title": "Atlas Shell · Classic",
       "alt": "Atlas Shell · Classic · AtlasOS, QEMU/OVMF",
-      "caption": "Classroom dashboard in the installed teacher session. QEMU/OVMF.",
+      "caption": "Classroom dashboard in the school research image's Live session. QEMU/OVMF.",
       "kind": "desktop",
       "width": 1280,
       "height": 800
@@ -51,8 +51,8 @@ export const captures = {
       "alt": "Atlas Kalem · AtlasOS, QEMU/OVMF",
       "caption": "Transparent annotation in the installed session. QEMU/OVMF.",
       "kind": "desktop",
-      "width": 1280,
-      "height": 800
+      "width": 1920,
+      "height": 1080
     },
     {
       "image": "/AtlasOS/images/product/atlasos/settings.webp",
@@ -60,8 +60,8 @@ export const captures = {
       "alt": "Settings · AtlasOS, QEMU/OVMF",
       "caption": "The settings landing screen. QEMU/OVMF.",
       "kind": "desktop",
-      "width": 1920,
-      "height": 1080
+      "width": 1280,
+      "height": 800
     },
     {
       "image": "/AtlasOS/images/product/atlasos/updates.webp",
@@ -114,7 +114,7 @@ export const captures = {
       "image": "/AtlasOS/images/product/atlasos/desktop.webp",
       "title": "Atlas Shell · Classic",
       "alt": "Atlas Shell · Classic · AtlasOS, QEMU/OVMF",
-      "caption": "Kurulu öğretmen oturumundaki sınıf ana ekranı. QEMU/OVMF.",
+      "caption": "Okul araştırma görüntüsünün Live sınıf ana ekranı. QEMU/OVMF.",
       "kind": "desktop",
       "width": 1280,
       "height": 800
@@ -161,8 +161,8 @@ export const captures = {
       "alt": "Atlas Kalem · AtlasOS, QEMU/OVMF",
       "caption": "Kurulu sistemde saydam çizim. QEMU/OVMF.",
       "kind": "desktop",
-      "width": 1280,
-      "height": 800
+      "width": 1920,
+      "height": 1080
     },
     {
       "image": "/AtlasOS/images/product/atlasos/settings.webp",
@@ -170,8 +170,8 @@ export const captures = {
       "alt": "Ayarlar · AtlasOS, QEMU/OVMF",
       "caption": "Ayarlar ana ekranı. QEMU/OVMF.",
       "kind": "desktop",
-      "width": 1920,
-      "height": 1080
+      "width": 1280,
+      "height": 800
     },
     {
       "image": "/AtlasOS/images/product/atlasos/updates.webp",

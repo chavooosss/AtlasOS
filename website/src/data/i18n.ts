@@ -9,7 +9,7 @@ export const copy = {
     home: {
       title: "AtlasOS", description: "AtlasOS is an Ubuntu-based Linux research release for interactive classroom boards, with Atlas Shell and education tools.",
       heroEyebrow: "An independent classroom Linux project", heroTitle: "A calmer Linux experience for the classroom.", heroText: "AtlasOS brings lesson materials, desktop tools and device controls together. This release is frozen for controlled research evaluation.", explore: "Explore AtlasOS", source: "View source on GitHub ↗", scroll: "Scroll to explore",
-      revealEyebrow: "A clear place to begin", revealTitle: "Meet the AtlasOS desktop.", revealText: "The working desktop of the frozen research release.", desktopAlt: "AtlasOS Classic desktop and classroom navigation running in QEMU", desktopTitle: "AtlasOS desktop", desktopCaption: "AtlasOS · QEMU/OVMF virtual session.",
+      revealEyebrow: "A clear place to begin", revealTitle: "Meet the AtlasOS desktop.", revealText: "The working desktop of the school research image.", desktopAlt: "AtlasOS Classic desktop and classroom navigation running in QEMU", desktopTitle: "AtlasOS desktop", desktopCaption: "AtlasOS · QEMU/OVMF virtual session.",
       storyLabel: "The AtlasOS desktop experience", storyPhotoLabel: "AtlasOS installed desktop", storyVersion: "AtlasOS · QEMU/OVMF", story: [
         { eyebrow: "01 · Made for the room", title: "Built around the classroom.", text: "A home screen brings lesson tools and system information into a familiar starting place." },
         { eyebrow: "02 · The everyday tools", title: "Teaching tools, close at hand.", text: "Shortcuts for common classroom tasks sit beside access to the wider Linux desktop." },
@@ -74,7 +74,7 @@ export const copy = {
     home: {
       title: "AtlasOS", description: "AtlasOS, etkileşimli tahtalar için Atlas Shell ve ders araçları içeren Ubuntu tabanlı bir Linux araştırma sürümüdür.",
       heroEyebrow: "Bağımsız bir sınıf Linux projesi", heroTitle: "Sınıflar için daha sade bir Linux deneyimi.", heroText: "AtlasOS ders materyallerini, masaüstü araçlarını ve aygıt kontrollerini bir araya getirir. Bu sürüm kontrollü araştırma için donduruldu.", explore: "AtlasOS’u keşfet", source: "GitHub’da kaynak kodu ↗", scroll: "Keşfetmek için kaydır",
-      revealEyebrow: "Güne başlamak için açık bir alan", revealTitle: "AtlasOS masaüstüyle tanışın.", revealText: "Dondurulmuş araştırma sürümünün çalışan masaüstü.", desktopAlt: "QEMU’da çalışan AtlasOS Classic masaüstü ve sınıf gezinmesi", desktopTitle: "AtlasOS masaüstü", desktopCaption: "AtlasOS · QEMU/OVMF sanal oturumu.",
+      revealEyebrow: "Güne başlamak için açık bir alan", revealTitle: "AtlasOS masaüstüyle tanışın.", revealText: "Okul araştırma görüntüsünün çalışan masaüstü.", desktopAlt: "QEMU’da çalışan AtlasOS Classic masaüstü ve sınıf gezinmesi", desktopTitle: "AtlasOS masaüstü", desktopCaption: "AtlasOS · QEMU/OVMF sanal oturumu.",
       storyLabel: "AtlasOS masaüstü deneyimi", storyPhotoLabel: "Kurulu AtlasOS masaüstü", storyVersion: "AtlasOS · QEMU/OVMF", story: [
         { eyebrow: "01 · Sınıf için", title: "Sınıf düzenine göre tasarlandı.", text: "Ders araçları ve sistem bilgileri, güne alışıldık bir başlangıç ekranıyla başlamanızı sağlar." },
         { eyebrow: "02 · Günlük araçlar", title: "Ders araçları elinizin altında.", text: "Sık kullanılan sınıf işleri için kısayollar, Linux masaüstüne erişimle yan yana durur." },
@@ -89,7 +89,7 @@ export const copy = {
         { title: "Büyük ekranlara uygun", text: "Okunabilirliği ve dokunmatik kullanımı en baştan düşünün; uyumluluğu her cihazda ayrı doğrulayın." },
       ],
       openEyebrow: "Açık geliştirme", openTitle: "AtlasOS’un gelişimini takip edin.", openText: "Projenin durumunu ve sınırlarını kamuya açık belgelerden ve önceki uygulama kodundan inceleyin.",
-      finalEyebrow: "AtlasOS", finalTitle: "Sınıflar, ihtiyaçları düşünülerek geliştirilmiş yazılımları hak ediyor.", finalText: "Dondurulmuş araştırma sürümünın gerçek ekran görüntülerini ve belgelerini inceleyin.", finalGallery: "Arşivdeki ürün görüntüleri",
+      finalEyebrow: "AtlasOS", finalTitle: "Sınıflar, ihtiyaçları düşünülerek geliştirilmiş yazılımları hak ediyor.", finalText: "Araştırma görüntüsünün gerçek ekran görüntülerini ve belgelerini inceleyin.", finalGallery: "Arşivdeki ürün görüntüleri",
     },
     features: {
       title: "Özellikler", description: "AtlasOS’ta Atlas Shell, UEFI ve Calamares kurulumu, güncelleme kurtarma ve tanılama ZIP’i.", eyebrow: "Atlas deneyimi", heroTitle: "Dersin akışına göre şekillenen bir Linux ortamı.", heroText: "AtlasOS sınıf masaüstünü, Live oturumu ve Calamares Ext4/UEFI kurulumunu içerir. Donanım uyumluluğu cihaz bazında değerlendiriliyor.",

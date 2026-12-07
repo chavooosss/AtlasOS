@@ -1,4 +1,6 @@
-# AtlasOS build guide
+# Historical public-source build guide
+
+This guide covers the public source baseline identified by the root `VERSION` file. The [technical research release record](../research-rc3/release.md) identifies the current AtlasOS evaluation artifact and its evidence. This public build command produces the earlier Live image.
 
 ## Supported environment
 
@@ -40,7 +42,7 @@ The embedded `SHA256SUMS` validates selected files stored inside the ISO. The ex
 
 For a candidate, inspect ISO9660, BIOS and UEFI El Torito entries, hybrid metadata, the EFI image and root EFI files, Casper kernel/initrd/squashfs, every embedded checksum, external ISO checksum, then boot OVMF/QEMU and SeaBIOS/QEMU. File presence is not proof of successful boot.
 
-### G4.1 validation record (2026-10-05)
+### Historical G4.1 validation record (2026-10-05)
 
 - Built a separate base ISO and integrated candidate at `dist/validation/g4.1/`; protected historical ISOs were not overwritten.
 - The integrated candidate is `AtlasOS-0.6.2-g4.1-repro-test.iso` (3,475,963,904 bytes; SHA-256 `89523905f3e04814db2b6d0c34d141a45af8f0b50cef2dfc9dda72a5ffc1a492`). The external checksum is in `dist/validation/g4.1/integrated/SHA256SUMS.txt`.

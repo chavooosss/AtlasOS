@@ -6,7 +6,7 @@ AtlasOS, sınıf bilgisayarları ve etkileşimli tahtalar için geliştirilen ba
 
 - **Atlas Shell** dersler, dosyalar, ayarlar ve Dock’u bir araya getirir. Classic, Light ve Dark temaları sunar.
 - **Materyal Merkezi** sınıf ve ders düzeyine göre eğitim kaynağı kısayolları sunar. Dış hizmetlerin erişim koşulları sağlayıcıya bağlıdır.
-- **Atlas Paper** PDF dosyalarını açar ve sunum için ders görünümü sağlar.
+- **Atlas Paper** PDF dosyalarını açar ve sunum için ders görünümü sağlar. İki görünüm de iki parmakla yakınlaştırmayı ve dokunarak gezinmeyi destekler.
 - **Atlas Media** desteklenen yerel ses ve video dosyalarını açar.
 - **Atlas Browser** eğitim kaynaklarını açar. Chrome yüklüyse seçili kaynaklar Chrome’a yönlendirilebilir.
 - **Atlas Kalem**, Pardus Kalem’den uyarlanmıştır. Beyaz tahta ve masaüstüne saydam çizim seçenekleri sunar.
