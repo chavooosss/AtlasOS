@@ -8,6 +8,8 @@ The public name is AtlasOS. The [technical release record](docs/research-rc3/rel
 
 The research release integrates the classroom desktop, Atlas Paper, Atlas Media, Atlas Browser and Atlas Kalem with a branded Ext4/UEFI installer. The signed update paths and recovery behavior are documented in the [architecture record](docs/research-rc3/architecture.md). This documentation update does not publish a new ISO or package.
 
+The final school image adds a shared boot and desktop emblem, consistent About views, independent whiteboard stroke colors and touch zoom and panning in Atlas Paper. The operator’s physical Lenovo checks and pending multi-touch acceptance are recorded against that exact image.
+
 ## [Unreleased]
 
 ### Added

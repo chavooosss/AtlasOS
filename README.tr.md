@@ -1,6 +1,6 @@
 # AtlasOS
 
-AtlasOS, sınıf bilgisayarları ve etkileşimli tahtalar için geliştirilen bağımsız, Ubuntu tabanlı bir Linux projesidir. AtlasOS araştırma sürümü donduruldu. ISO, kontrollü değerlendirme için saklanıyor.
+AtlasOS, sınıf bilgisayarları ve etkileşimli tahtalar için geliştirilen bağımsız, Ubuntu tabanlı bir Linux projesidir. AtlasOS’un okul araştırmasında kullanılacak nihai ISO’su donduruldu ve kontrollü değerlendirme için saklanıyor.
 
 [Resmî web sitesi](https://chavooosss.github.io/AtlasOS/tr/) · [English](README.md) · [Sürüm geçmişi](CHANGELOG.md)
 
@@ -13,6 +13,8 @@ AtlasOS, sınıf bilgisayarları ve etkileşimli tahtalar için geliştirilen ba
 - Öğretmen, öğrenci ve Atlas Teknik rolleri ayrı yetkilere sahiptir. Güncelleme uygulaması Atlas Teknik kimlik doğrulaması gerektirir.
 
 AtlasOS, Live USB açılışını ve Calamares üzerinden temiz Ext4/UEFI kurulumu destekler. Ubuntu ve AtlasOS imza zincirleri ayrıdır. Kesinti sonrasında paket durumu ve işlem kayıtları denetlenir. Ayrıntılar [mimari](docs/research-rc3/architecture.md), [kurulum](docs/research-rc3/installation.md) ve [sürüm kaydında](docs/research-rc3/release.md).
+
+Proje operatörü, fiziksel Lenovo’da logoyu, Hakkında ekranlarını, beyaz tahta renklerini, açılışı, kapanışı ve genel işleyişi doğruladı. Atlas Paper’ın fiziksel çoklu dokunmatik kabulü bekliyor.
 
 Kamusal depo belgeleri, web sitesi kaynaklarını ve önceki uygulama kodunu barındırır. Dondurulmuş sistemin tam derleme girdileri ayrı tutulur.
 

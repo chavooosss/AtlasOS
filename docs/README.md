@@ -5,6 +5,7 @@ Start with the product overview and current status, then choose the engineering 
 ## Product and current status
 
 - [Project status](project/status.md) — public source baseline, research release, and evidence limits.
+- [Final research image and physical acceptance](research-rc3/release.md).
 - [Current product screenshots](research-rc3/screenshots.md) — provenance and scope for public UI captures.
 - [Publication record](project/publication-record.md) — public source-repository baseline and binary status.
 - [Roadmap](../ROADMAP.md) and [changelog](../CHANGELOG.md).
@@ -21,7 +22,7 @@ Start with the product overview and current status, then choose the engineering 
 - [Historical 0.6.4 Smartboard Demo test image](validation/selected-0.6.4-smartboard-demo.md) — exact local artifact identity and validation boundary.
 - [0.6.3 RC physical validation](validation/physical-0.6.3-rc1.md) — owner-reported, one-device result.
 - [Historical 0.6.2 physical validation](validation/physical-0.6.2.md).
-- [Release integrity](validation/release-integrity.md) — embedded-manifest caveat for the integrated historical ISO.
+- [Historical release integrity](validation/release-integrity.md) — embedded-manifest caveat for the integrated historical ISO.
 - [Release and download status](release/README.md).
 
 ## Rights and publication boundaries

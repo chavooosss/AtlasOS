@@ -1,6 +1,6 @@
 # Installation and evaluation
 
-The frozen RC3 candidate is an amd64 UEFI image for controlled evaluation. It starts a Live session and includes Calamares for a clean Ext4 installation. The EFI System Partition uses FAT32. Exact image information is in the [release record](release.md).
+The final school research image is an amd64 UEFI image for controlled evaluation. It starts a Live session and includes Calamares for a clean Ext4 installation. The EFI System Partition uses FAT32. Exact image information is in the [release record](release.md).
 
 1. Obtain the approved evaluation image from the project operator and verify its SHA-256.
 2. Back up the intended target before writing installer media or changing a disk. Confirm the USB device before writing the ISO.

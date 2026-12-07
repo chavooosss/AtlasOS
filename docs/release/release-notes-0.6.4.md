@@ -2,7 +2,7 @@
 
 ## Overview
 
-AtlasOS 0.6.4 is the current Development Preview source candidate for an education-focused Ubuntu-based Live Linux environment. It continues the smartboard interface work, system UI polish, and UEFI boot improvements from the 0.6.3 development line. The project owner selected a pre-existing local Smartboard Demo image for manual USB testing: 3,273,457,664 bytes, SHA-256 `491c2a931a3f8ecfe75f0bd25bf6d1c10fac7670b978b491310ed90b1d677587`. Its source commit is not recorded, so it is not represented as a build of current `main`. See the [artifact record](../validation/selected-0.6.4-smartboard-demo.md). It has not been published as a download. A source-matched 0.6.4 test ISO is intended to be prepared separately; the selected pre-existing image remains the immediate manual test target, and its build commit is unknown.
+This historical milestone recorded AtlasOS 0.6.4 as a Development Preview for an education-focused Ubuntu-based Live Linux environment. It continues the smartboard interface work, system UI polish, and UEFI boot improvements from the 0.6.3 development line. The project owner selected a pre-existing local Smartboard Demo image for manual USB testing: 3,273,457,664 bytes, SHA-256 `491c2a931a3f8ecfe75f0bd25bf6d1c10fac7670b978b491310ed90b1d677587`. Its source commit is not recorded, so it is not represented as a build of current `main`. See the [artifact record](../validation/selected-0.6.4-smartboard-demo.md). It was retained for manual testing. At the time a source-matched test ISO was planned separately. See the [final research release record](../research-rc3/release.md) for the frozen school image.
 
 ## Highlights
 

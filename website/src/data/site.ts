@@ -1,7 +1,7 @@
 export const site = {
   name: 'AtlasOS',
   repo: 'https://github.com/chavooosss/AtlasOS',
-  releases: 'https://github.com/chavooosss/AtlasOS/releases',
+  releaseRecord: 'https://github.com/chavooosss/AtlasOS/blob/main/docs/research-rc3/release.md',
   issues: 'https://github.com/chavooosss/AtlasOS/issues',
   license: 'https://github.com/chavooosss/AtlasOS/blob/main/LICENSE?plain=1',
   security: 'https://github.com/chavooosss/AtlasOS/blob/main/SECURITY.md',

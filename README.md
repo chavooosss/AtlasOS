@@ -1,6 +1,6 @@
 # AtlasOS
 
-AtlasOS is an independent, Ubuntu-based Linux project for classroom computers and interactive displays. This repository documents the frozen AtlasOS research release. The ISO is kept for controlled evaluation.
+AtlasOS is an independent, Ubuntu-based Linux project for classroom computers and interactive displays. This repository documents the final frozen AtlasOS school research image, which is kept for controlled evaluation.
 
 [Official website](https://chavooosss.github.io/AtlasOS/) · [Türkçe](README.tr.md) · [Changelog](CHANGELOG.md) · [Report a security issue](SECURITY.md)
 
@@ -30,7 +30,7 @@ On Ext4, interrupted transactions are checked against persistent records and the
 
 ## Research and availability
 
-The public repository contains project documentation, website sources and historical public implementation. The implementation history in this repository differs from the complete frozen system documented here. The complete build inputs are maintained separately. The [release record](docs/research-rc3/release.md) identifies the exact image, known limitations and test scope. No broad device-compatibility or comparative classroom performance result has been established. The project is independent of Canonical, Ubuntu and the referenced education services.
+The public repository contains project documentation, website sources and historical public implementation. The implementation history in this repository differs from the complete frozen system documented here. The complete build inputs are maintained separately. The [release record](docs/research-rc3/release.md) identifies the exact image and records the operator’s physical Lenovo checks. Physical multi-touch acceptance for Atlas Paper remains pending. No broad device-compatibility or comparative classroom performance result has been established. The project is independent of Canonical, Ubuntu and the referenced education services.
 
 ## License and attribution
 

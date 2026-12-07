@@ -1,6 +1,6 @@
 # AtlasOS architecture (0.6.2)
 
-This overview describes the current source and the bounded 0.6.2 validation record. **Implemented** means present in source/configuration. **Validated** applies only to the named evidence and does not imply general hardware compatibility. **Partial** identifies a feature with known scope limits. **Planned** is not implemented.
+This overview describes the public source lineage and the bounded 0.6.2 validation record. See the [research architecture](../research-rc3/architecture.md) for the frozen school system. **Implemented** means present in source/configuration. **Validated** applies only to the named evidence and does not imply general hardware compatibility. **Partial** identifies a feature with known scope limits. **Planned** is not implemented.
 
 ## Product layers
 
