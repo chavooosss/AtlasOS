@@ -1,32 +1,17 @@
 # AtlasOS roadmap
 
-This roadmap describes product and engineering directions, not commitments or dates. Work is selected based on user needs and evidence from implementation and testing.
+AtlasOS is frozen for research evaluation. The public project is consolidating documentation, release evidence and the official website.
 
-## Current focus
+## AtlasOS status
 
-- Refine the classroom-facing desktop and system controls while keeping the AtlasOS visual identity consistent.
-- Improve usability at interactive-board resolutions, touch targets, keyboard access, and accessibility.
-- Make network status and recovery actions clearer across wired and wireless devices.
-- Keep build and validation instructions reproducible and honest about host requirements.
+- The candidate includes Atlas Shell, classroom applications and a Calamares Ext4/UEFI installation profile.
+- Signed AtlasOS application updates and selected Ubuntu updates have separate trust paths and maintenance approval.
+- Hardware support is evaluated per device. Virtual captures show product behavior in a controlled environment.
+- Comparative research results are pending.
 
-## Near-term engineering
+## Public documentation
 
-- Expand documented checks for UI behavior, scaling, input, network, audio, and removable media.
-- Build a broader device test matrix with model-specific evidence before making compatibility claims.
-- Improve diagnostics and operational guidance for teachers and school technical staff.
-- Continue reducing build-environment workarounds and recording the provenance of generated artifacts.
-
-## Future product directions
-
-- Explore an installer and safe first-boot setup.
-- Investigate classroom profiles and device provisioning.
-- Evaluate maintainable offline educational-resource workflows.
-- Study accessibility and teacher workflows with documented methods and participants.
-
-## Longer-term research
-
-- School device administration and policy management.
-- Broader interactive-board and laptop compatibility.
-- Educational-service integration only where official interfaces and permission exist.
-
-No installer, centralized administration, broad hardware qualification, or official MEB/EBA/OGM/MEBİ integration is currently claimed. See [project status](docs/project/status.md) for implemented capabilities and validation scope.
+- [Architecture and update trust](docs/research-rc3/architecture.md)
+- [Installation and compatibility](docs/research-rc3/installation.md)
+- [Release status](docs/research-rc3/release.md)
+- [Licensing and distribution review](docs/licensing/distribution.md)

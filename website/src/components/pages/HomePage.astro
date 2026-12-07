@@ -32,7 +32,7 @@ const route = (path: string) => `/AtlasOS${locale === "tr" ? "/tr" : ""}${path}`
         <h2 id="product-reveal-title">{t.revealTitle}</h2>
         <p>{t.revealText}</p>
       </div>
-      <ProductCapture src="/AtlasOS/images/product/atlasos-desktop-0.6.3-rc.webp" alt={t.desktopAlt} title={t.desktopTitle} caption={t.desktopCaption} kind="desktop" eager={true} width={1920} height={1080} className="cinematic-capture" />
+      <ProductCapture src="/AtlasOS/images/product/atlasos/desktop.webp" alt={t.desktopAlt} title={t.desktopTitle} caption={t.desktopCaption} kind="desktop" eager={true} width={1280} height={800} className="cinematic-capture" />
     </div>
     <span class="scene-coordinate" aria-hidden="true">01 / THE DESKTOP</span>
   </section>
@@ -42,7 +42,7 @@ const route = (path: string) => `/AtlasOS${locale === "tr" ? "/tr" : ""}${path}`
       <div class="story-visual">
         <div class="story-sticky">
           <div class="story-photo-frame">
-            <img src="/AtlasOS/images/product/atlasos-desktop-0.6.3-rc.webp" alt={t.desktopAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+            <img src="/AtlasOS/images/product/atlasos/desktop.webp" alt={t.desktopAlt} width="1280" height="800" loading="lazy" decoding="async" />
           </div>
           <div class="story-photo-label"><span>{t.storyPhotoLabel}</span><span>{t.storyVersion}</span></div>
         </div>
@@ -69,7 +69,7 @@ const route = (path: string) => `/AtlasOS${locale === "tr" ? "/tr" : ""}${path}`
       </div>
       <div class="board-presentation reveal-on-scroll">
         <div class="board-frame">
-          <img src="/AtlasOS/images/product/atlasos-desktop-0.6.3-rc.webp" alt={t.classroomAlt} width="1920" height="1080" loading="lazy" decoding="async" />
+          <img src="/AtlasOS/images/product/atlasos/desktop.webp" alt={t.classroomAlt} width="1280" height="800" loading="lazy" decoding="async" />
         </div>
         <p>{t.classroomCaption}</p>
       </div>
@@ -84,7 +84,7 @@ const route = (path: string) => `/AtlasOS${locale === "tr" ? "/tr" : ""}${path}`
         <p>{t.bootText}</p>
         <a class="text-link" href={route("/screenshots/")}>{t.bootLink}</a>
       </div>
-      <ProductCapture src="/AtlasOS/images/atlasos-boot-manager.png" alt={t.bootAlt} title="Atlas Boot Manager" caption={t.bootCaption} kind="boot" width={1600} height={900} />
+      <ProductCapture src="/AtlasOS/images/product/atlasos/startup.webp" alt={t.bootAlt} title="AtlasOS · Plymouth" caption={t.bootCaption} kind="boot" width={1280} height={800} />
     </div>
   </section>
 

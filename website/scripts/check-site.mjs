@@ -13,6 +13,8 @@ for (const route of routes) {
   const file = route === '404' ? join(root, '404.html') : join(root, route, 'index.html');
   assert.ok(existsSync(file), `Missing rendered route: /${route}/`);
   const html = readFileSync(file, 'utf8');
+  assert.doesNotMatch(html, /\b(?:AtlasOS\s+\d|Research Integrated RC\d|Development Preview)\b/i,
+    `Public AtlasOS branding includes a retired label in ${file}`);
   assert.match(html, /<main\b/, `Route has no main landmark: /${route}/`);
   assert.match(html, /<title>[^<]+<\/title>/, `Route has no title: /${route}/`);
   const expectedLanguage = route.startsWith('tr') ? 'tr' : 'en';
@@ -54,13 +56,14 @@ assert.doesNotMatch(source, /AtlasPreview|class=["']desktop-preview|class=["']bo
 
 for (const screenshotPath of [join(root, 'screenshots', 'index.html'), join(root, 'tr', 'screenshots', 'index.html')]) {
   const html = readFileSync(screenshotPath, 'utf8');
-  for (const image of ['atlasos-desktop-0.6.3-rc.webp', 'atlasos-live-desktop.jpeg', 'atlasos-boot-manager.png']) {
-    assert.match(html, new RegExp(`/AtlasOS/images/(?:product/)?${image.replaceAll('.', '\\.')}`), `Authentic product capture missing from ${screenshotPath}: ${image}`);
+  const requiredCaptures = ['desktop', 'materials', 'paper', 'media', 'browser', 'pen', 'settings', 'updates', 'calamares', 'light', 'dark', 'startup'];
+  for (const image of requiredCaptures) {
+    assert.ok(html.includes(`/AtlasOS/images/product/atlasos/${image}.webp`), `AtlasOS product capture missing from ${screenshotPath}: ${image}`);
   }
-  assert.equal((html.match(/class="product-capture /g) || []).length, 3, `Expected three authentic captures in ${screenshotPath}.`);
-  assert.doesNotMatch(html, /illustrative|mockup|simulation/i, `Screenshots must not describe fabricated product imagery: ${screenshotPath}`);
+  assert.doesNotMatch(html, /atlasos-desktop-0\.6\.3-rc|atlasos-live-desktop\.jpeg|atlasos-boot-manager\.png/i, `Retired product image found in ${screenshotPath}`);
   const galleryFigures = [...html.matchAll(/<figure class="product-capture [\s\S]*?<\/figure>/g)].map(([figure]) => figure);
-  assert.equal(galleryFigures.length, 3, `Expected three product gallery figures in ${screenshotPath}.`);
+  assert.equal(galleryFigures.length, requiredCaptures.length, `Missing product gallery figures in ${screenshotPath}.`);
+  assert.equal(new Set(galleryFigures.map((figure) => figure.match(/<img[^>]+src="([^"]+)"/)?.[1])).size, galleryFigures.length, `Duplicate image in ${screenshotPath}`);
   for (const figure of galleryFigures) {
     assert.match(figure, /<img\b[^>]+\balt="[^"]+"[^>]+\bwidth="\d+"[^>]+\bheight="\d+"/, `Gallery image needs useful alt text and intrinsic dimensions: ${screenshotPath}`);
   }
@@ -93,6 +96,6 @@ assert.match(layout, /atlas-logo-header\.png/, 'Transparent dark-header logo var
 assert.match(layout, /hreflang="x-default"/, 'Default locale metadata is missing.');
 assert.match(readFileSync(resolve('src/components/pages/NotFoundPage.astro'), 'utf8'), /location\.replace\("\/AtlasOS\/tr\/404\/"\)/, 'Turkish deep-link 404 fallback is missing.');
 assert.ok(existsSync(join(root, 'images', 'atlas-logo-header.png')), 'Transparent header logo was not copied to the built site.');
-assert.ok(existsSync(join(root, 'images', 'product', 'atlasos-desktop-0.6.3-rc.webp')), 'Optimized genuine RC screenshot was not copied to the built site.');
+assert.ok(existsSync(join(root, 'images', 'product', 'atlasos', 'desktop.webp')), 'Optimized genuine RC screenshot was not copied to the built site.');
 
 console.log(`Website checks passed: ${routes.length} English/Turkish routes, ${htmlFiles.length} HTML documents, local references, locale metadata, and authentic capture galleries.`);

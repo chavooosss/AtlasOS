@@ -26,13 +26,14 @@ class SmartboardDemoTests(unittest.TestCase):
         if self.ui is None:
             loader = importlib.machinery.SourceFileLoader("atlasos_ui_demo_test", str(UI))
             spec = importlib.util.spec_from_loader(loader.name, loader)
-            self.__class__.ui = importlib.util.module_from_spec(spec)
+            ui = importlib.util.module_from_spec(spec)
             try:
-                loader.exec_module(self.__class__.ui)
+                loader.exec_module(ui)
             except ModuleNotFoundError as error:
                 if error.name == "PySide6" or (error.name and error.name.startswith("PySide6.")):
                     self.skipTest("PySide6 is required for the AtlasAudio runtime test")
                 raise
+            self.__class__.ui = ui
         return self.ui
 
     def test_board_density_uses_real_viewport_and_material_cards_wrap(self):

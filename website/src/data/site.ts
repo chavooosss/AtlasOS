@@ -3,7 +3,7 @@ export const site = {
   repo: 'https://github.com/chavooosss/AtlasOS',
   releases: 'https://github.com/chavooosss/AtlasOS/releases',
   issues: 'https://github.com/chavooosss/AtlasOS/issues',
-  license: 'https://github.com/chavooosss/AtlasOS/blob/main/LICENSE',
+  license: 'https://github.com/chavooosss/AtlasOS/blob/main/LICENSE?plain=1',
   security: 'https://github.com/chavooosss/AtlasOS/blob/main/SECURITY.md',
   roadmap: 'https://github.com/chavooosss/AtlasOS/blob/main/ROADMAP.md',
 };

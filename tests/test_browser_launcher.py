@@ -171,7 +171,7 @@ class BrowserLauncherTests(unittest.TestCase):
             (fake_bin / "zenity").chmod(0o755)
             (fake_bin / "pkexec").write_text("#!/bin/sh\nprintf called > '" + str(marker) + "'\nexit 0\n", encoding="utf-8")
             (fake_bin / "pkexec").chmod(0o755)
-            env = self.environment(root, fake_bin)
+            env = self.environment(root, fake_bin, PATH=str(fake_bin))
             result = subprocess.run(["/bin/bash", str(LAUNCHER)], env=env, text=True,
                                     capture_output=True, timeout=10, check=False)
             self.assertEqual(result.returncode, 0, result.stderr)

@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   source-and-python:
-    name: Source policy and Python
+    name: Python unit tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -22,12 +22,31 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Install test-only Qt dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y libegl1 libgl1 libnss3 libxkbcommon0
+          python -m pip install --only-binary=:all: PySide6==6.10.2
+          python -c 'from PySide6.QtCore import QProcess; from PySide6.QtWebEngineQuick import QtWebEngineQuick'
       - name: Compile Python sources
         run: python -m compileall -q config/includes.chroot/usr/local tests tools/ci
-      - name: Python unit tests
+      - name: Run Python unit tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+          ATLASOS_RUN_QML_RUNTIME_TESTS: "1"
         run: python -m unittest discover -s tests -p 'test_*.py' -v
-      - name: Repository policy, docs, manifest, and artifact guard
-        run: python tools/ci/check_repo.py
+
+  source-policy:
+    name: Repository policy, docs, manifest and artifact guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python tools/ci/check_repo.py
 
   shell-and-dispatcher:
     name: Shell syntax and live-build dispatcher regression

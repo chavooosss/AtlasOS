@@ -2,6 +2,12 @@
 
 This is a selected milestone summary, not a complete reconstruction of AtlasOS development. The project predates its public Git baseline; earlier changes are represented by dated artifacts and validation records, not backfilled commits.
 
+## AtlasOS frozen research release
+
+The public name is AtlasOS. The [technical release record](docs/research-rc3/release.md) identifies the frozen artifact and exact package versions.
+
+The research release integrates the classroom desktop, Atlas Paper, Atlas Media, Atlas Browser and Atlas Kalem with a branded Ext4/UEFI installer. The signed update paths and recovery behavior are documented in the [architecture record](docs/research-rc3/architecture.md). This documentation update does not publish a new ISO or package.
+
 ## [Unreleased]
 
 ### Added

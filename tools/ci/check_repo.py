@@ -17,11 +17,17 @@ ROOT = Path(__file__).resolve().parents[2]
 MANIFEST_PATH = ROOT / "docs/project/first-commit-manifest.json"
 PUBLIC_DOCS = (
     "README.md",
+    "README.tr.md",
     "CHANGELOG.md",
     "ROADMAP.md",
     "CONTRIBUTING.md",
     "SECURITY.md",
     "docs/README.md",
+    "docs/research-rc3/architecture.md",
+    "docs/research-rc3/installation.md",
+    "docs/research-rc3/release.md",
+    "docs/research-rc3/screenshots.md",
+    "docs/licensing/distribution.md",
     "docs/architecture/overview.md",
     "docs/architecture/source-map.md",
     "docs/build/README.md",
@@ -222,7 +228,7 @@ def check_manifest_and_version(errors: list[str]) -> set[str]:
     if missing_critical:
         fail(f"first-commit manifest is missing critical source paths: {sorted(missing_critical)}", errors)
 
-    for relative in ("README.md", "CHANGELOG.md", "SECURITY.md", "docs/project/status.md", "docs/build/README.md"):
+    for relative in ("CHANGELOG.md", "docs/project/status.md", "docs/build/README.md"):
         content = (ROOT / relative).read_text(encoding="utf-8")
         if version not in content:
             fail(f"current authoritative document does not mention VERSION {version}: {relative}", errors)
@@ -314,6 +320,13 @@ def check_chrome_privilege_policy(errors: list[str]) -> None:
     if "NOPASSWD: ALL" in helper:
         fail("Chrome helper must not introduce broad passwordless sudo", errors)
 
+def check_public_branding(errors: list[str]) -> None:
+    numbered = re.compile(r"(?i)\b(?:AtlasOS\s+\d|Research Integrated RC\d|Development Preview)\b")
+    for relative in ("README.md", "README.tr.md", "ROADMAP.md", "SECURITY.md"):
+        if numbered.search((ROOT / relative).read_text(encoding="utf-8")):
+            fail(f"public product branding must use AtlasOS in {relative}", errors)
+
+
 def check_public_docs(errors: list[str]) -> None:
     link_pattern = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
     for relative in PUBLIC_DOCS:
@@ -356,6 +369,7 @@ def main() -> int:
     errors: list[str] = []
     source_files = check_manifest_and_version(errors)
     check_public_docs(errors)
+    check_public_branding(errors)
     check_future_browser_policy(errors)
     check_chrome_privilege_policy(errors)
     files = git_index_files()

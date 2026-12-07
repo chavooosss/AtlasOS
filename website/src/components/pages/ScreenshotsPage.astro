@@ -13,5 +13,11 @@ const t = copy[locale].screenshots;
       {t.captures.map((capture, index) => <ProductCapture src={capture.image} alt={capture.alt} title={capture.title} caption={capture.caption} kind={capture.kind} width={capture.width} height={capture.height} eager={index === 0} />)}
     </div>
     <p class="gallery-footnote">{t.footnote}</p>
+    <p class="gallery-footnote">
+      {locale === "tr" ? "Görsel kaynakları" : "Capture credits"} ·
+      <a href="https://svs.gsfc.nasa.gov/5319/">NASA Goddard Space Flight Center Scientific Visualization Studio</a> ·
+      <a href="https://www.geogebra.org/geometry">© GeoGebra GmbH</a> ·
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">{locale === "tr" ? "GeoGebra ekran görüntüsünün lisansı" : "GeoGebra capture license"}</a>
+    </p>
   </div></section>
 </SiteLayout>

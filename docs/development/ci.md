@@ -1,6 +1,6 @@
 # CI and quality gates
 
-AtlasOS 0.6.4 is the current Development Preview source candidate. CI checks source quality and repository hygiene; it does not certify hardware compatibility or produce release images. The 0.6.3 physical validation report remains historical evidence.
+CI verifies the public repository, its historical implementation tests and the AtlasOS website. The frozen research artifact has its own [technical acceptance record](../research-rc3/release.md). Hosted checks do not certify physical hardware or build ISO images.
 
 ## Tiers
 
@@ -14,11 +14,13 @@ Workflows use read-only repository permissions and do not need repository secret
 
 ## Local required checks
 
+The hosted Python job installs a pinned PySide6 version and verifies the Qt imports before running the complete test discovery command, including the Atlas Paper QML runtime tests. The browser cancellation fixture uses a controlled PATH so a host-installed browser cannot change the behavior being tested. Repository policy runs independently of Python unit-test failures. The website job validates the bilingual static output and can package a candidate from a manually selected branch. Deployment remains on main.
+
 From the project root:
 
 ```bash
 python3 -m compileall -q config/includes.chroot/usr/local tests tools/ci
-python3 -m unittest discover -s tests -p 'test_*.py' -v
+QT_QPA_PLATFORM=offscreen ATLASOS_RUN_QML_RUNTIME_TESTS=1 python3 -m unittest discover -s tests -p 'test_*.py' -v
 python3 tools/ci/check_repo.py --source-tree  # pre-Git local mode
 cargo fmt --manifest-path atlas-boot/Cargo.toml --check
 cargo test --manifest-path atlas-boot/Cargo.toml --locked
